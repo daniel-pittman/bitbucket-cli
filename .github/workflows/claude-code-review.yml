@@ -1,5 +1,4 @@
 # Automated Claude code review on every pull request, preceded by a free,
-# probe: a comment-only edit, so this PR's workflow differs from the default branch.
 # token-free Semgrep (OSS) security scan whose findings the review folds in.
 #
 # This workflow uses the OAuth-bound CLAUDE_CODE_OAUTH_TOKEN (provisioned by
