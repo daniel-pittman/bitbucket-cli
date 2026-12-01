@@ -84,3 +84,5 @@ Examples, fixtures, docs, and comments must use **fictional names** and **generi
 
 The discipline is at the moment of writing — easier than scrubbing later.
 
+
+<!-- probe: temporary line for a CI probe, removed when the PR closes (1) -->
