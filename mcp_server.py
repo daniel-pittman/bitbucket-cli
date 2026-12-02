@@ -102,11 +102,11 @@ _VENV_LOCK = _VENV_DIR.parent / f"{_VENV_DIR.name}.lock"
 # leaving them on the old major version, where the import below fails.
 _VENV_READY = _VENV_DIR / ".bbenv-ready"
 # The <3 ceiling keeps a breaking mcp 3.x release from installing on a
-# fresh-machine bootstrap and breaking every subsequent launch. 2.1.1 is
-# the floor because mcp 2.x renamed FastMCP to MCPServer
+# fresh-machine bootstrap and breaking every subsequent launch. The floor
+# must be a 2.x release, because mcp 2.x renamed FastMCP to MCPServer
 # (mcp.server.mcpserver), the API this module imports. Must match the
 # pyproject.toml [mcp] extra (a test enforces it).
-_VENV_DEPS = ("mcp>=2.1.1,<3",)  # No heavy deps (no torch / sentence-transformers).
+_VENV_DEPS = ("mcp>=2.3.0,<3",)  # No heavy deps (no torch / sentence-transformers).
 _VENV_MIN_PY = (3, 10)  # bb_api uses PEP 604 unions; mcp also needs >=3.10
 
 
