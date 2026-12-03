@@ -1,0 +1,27 @@
+# The version below must equal the VERSION file; tests/test_citation.py
+# enforces it, so a release bumps both.
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "bb: a Bitbucket Cloud CLI and MCP server"
+abstract: >-
+  bb is a client for the Bitbucket Cloud REST API v2.0 with two parallel
+  implementations of the same contract: a bash command-line interface that
+  depends only on curl and jq, and a Python Model Context Protocol (MCP)
+  server that exposes the same pipelines, pull request, repository, branch
+  and variable operations, plus git-context helpers, as tools an AI
+  assistant can call.
+authors:
+  - given-names: Daniel
+    family-names: Pittman
+    orcid: "https://orcid.org/0000-0002-0888-3587"
+version: "1.11.0"
+license: MIT
+repository-code: "https://github.com/daniel-pittman/bitbucket-cli"
+keywords:
+  - bitbucket
+  - cli
+  - mcp
+  - pipelines
+  - pull-requests
+  - developer-tools
