@@ -15,7 +15,7 @@ authors:
   - given-names: Daniel
     family-names: Pittman
     orcid: "https://orcid.org/0000-0002-0888-3587"
-version: "1.11.0"
+version: "1.12.0"
 license: MIT
 repository-code: "https://github.com/daniel-pittman/bitbucket-cli"
 keywords:
