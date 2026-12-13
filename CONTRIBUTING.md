@@ -84,3 +84,5 @@ Examples, fixtures, docs, and comments must use **fictional names** and **generi
 
 The discipline is at the moment of writing — easier than scrubbing later.
 
+
+<!-- probe: temporary comment line, safe to ignore -->
