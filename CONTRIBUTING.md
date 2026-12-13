@@ -90,3 +90,4 @@ The discipline is at the moment of writing — easier than scrubbing later.
 <!-- probe: third temporary line -->
 <!-- probe: fourth temporary line -->
 <!-- probe: fifth temporary line -->
+<!-- probe: final temporary line -->
